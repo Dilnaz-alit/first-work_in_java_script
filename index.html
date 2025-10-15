@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+</body>
+<script>
+    var a = 5;
+    var b = "Hello, World";
+    var c; 
+    var d = Number("burger")
+    console.log(a);
+    console.log(b);
+    console.log(c);
+    console.log(d);
+    
+    var price = prompt("Введите цену");
+    var discount = 0;
+    var result_cost = price - (price * discount) / 100;
+    result_cost = result_cost.toFixed(2);
+
+    if (price < 1000) {
+        discount = 0;
+        alert("Скидки отсутствуют");
+        alert("Цена товара " + price);
+    }
+    if (price >= 1000 && price < 5000) {
+        discount = 5;
+        alert("Ваша скидка 5%!");
+        alert("Итоговая цена товара " + result_cost);
+    } 
+    if (price >= 5000 && price < 10000) {
+        discount = 10;
+        alert("Ваша скидка 10%!");
+        alert("Итоговая цена товара " + result_cost);
+    } 
+    if (price >= 10000) {
+        discount = 15;
+        alert("Ваша скидка 15%!");
+        alert("Итоговая цена товара " + result_cost);
+    }
+    
+    console.log(result_cost);
+
+    var price = parseFloat (price);
+
+    if (isNaN(price) || price < 0) {
+        alert("Введите цену товара! Значение некорректное");
+    }
+    else {
+        discount = 0;
+    }
+    </script>
+    
+</html>
